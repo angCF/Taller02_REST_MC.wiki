@@ -2,7 +2,7 @@
 
 ## Vídeo 1 - Parte 1. Jersey
 
-
+https://youtu.be/1KtCbeBYyiA
 
 ## Vídeo 2 - Parte 2. Microservicios con spring boot
 
